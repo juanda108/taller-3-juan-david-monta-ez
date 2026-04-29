@@ -52,7 +52,6 @@ const consultarPorEstado = (coleccion) => {
     })
 
     console.log(actividadesPendientes)
-
   } else {
     console.log("Estado ingresado no válido")
   }
